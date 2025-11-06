@@ -10,6 +10,7 @@ import StateDetailsPage from "./components/state/StateDetails.jsx";
 import Login from "./auth/Login.jsx";
 import Register from "./auth/register.jsx";
 import LoadingScreen from "./components/Loading.jsx";
+import { stateDetails } from "./components/state/StateData.jsx";
 
 
 function MainContent() {
@@ -59,7 +60,7 @@ function MainContent() {
             />
           <Route path="/login" element={<Login/>} /> 
           <Route path="register" element={<Register/>} />
-          <Route path="/states/assam" element={<StateDetailsPage/>} />
+          <Route path="/states/assam" element={<StateDetailsPage details = {stateDetails.assam}/>} />
         </Routes>
       </motion.div>
     
