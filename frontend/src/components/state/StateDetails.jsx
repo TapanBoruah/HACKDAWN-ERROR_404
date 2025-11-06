@@ -2,8 +2,7 @@ import React, { useRef } from "react";
 import { motion } from "framer-motion";
 import { useNavigate, useParams } from "react-router-dom";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import Tabs from "../Tabs.jsx";
-import RainCanvas from "./RainCanvas.jsx";
+import RainCanvas from "../RainCanvas.jsx";
 import Header from "../Header.jsx";
 
 
@@ -68,7 +67,7 @@ export default function StateDetailsPage({ details }) {
       className="max-w-6xl mx-auto px-6 py-20"
       >
         <h2 className="text-3xl font-bold text-green-800 bg-gray-100 rounded-2xl p-4 mb-4">About</h2>
-          <Tabs data={details.about} />
+          {/* <Tabs data={details.about} /> */}
           
       </motion.div>
 
