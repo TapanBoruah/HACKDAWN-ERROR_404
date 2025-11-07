@@ -66,6 +66,7 @@ function MainContent() {
           <Route path="/states/assam" element={<StateDetailsPage details = {stateDetails.assam}/>} />
           <Route path="/states/nagaland" element={<StateDetailsPage details = {stateDetails.nagaland}/>} />
           <Route path="/states/manipur" element={<StateDetailsPage details = {stateDetails.manipur}/>} />
+          <Route path="/states/arunachal" element={<StateDetailsPage details = {stateDetails.arunachal}/>} />
           <Route path="/state/:stateName/attractions" element={<AttractionsPage />} />
         </Routes>
       </motion.div>

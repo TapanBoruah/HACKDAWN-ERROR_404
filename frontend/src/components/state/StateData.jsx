@@ -332,10 +332,10 @@ arunachal: {
       desc: `Arunachal Pradesh, known as the **Land of the Rising Sun**, is home to over **26 major tribes and more than 100 sub-tribes**, each with its own traditions, dialects, and festivals. The people celebrate life in close harmony with nature through vibrant festivals like **Losar**, **Solung**, and **Nyokum**.  
       The region’s culture is expressed in its colorful attire, bamboo and cane crafts, folk dances like the **Apatani and Monpa dances**, and warm hospitality. Tibetan Buddhist monasteries, tribal heritage, and spiritual serenity make Arunachal a land where **tradition meets tranquility**.`,
       images: [
-        "/images/culture/arunachal-festival.jpg",
-        "/images/culture/monpa-dance.jpg",
-        "/images/culture/tawang-monastery.jpg",
-        "/images/culture/tribal-attire.jpg",
+        "/images/culture/arunachal-festival.png",
+        "/images/culture/monpa-dance.png",
+        "/images/culture/tawang-monastery.png",
+        "/images/culture/tribal-attire.png",
       ],
     },
     bestTime: {
@@ -345,10 +345,10 @@ arunachal: {
       **Activities:** Ideal for trekking, monastery visits, and attending cultural festivals.  
       **Highlights:** The **Tawang Festival** (October) and **Losar** (February) are perfect occasions to witness traditional dances, local music, and Buddhist rituals.`,
       images: [
-        "/images/besttime/tawang-snow.jpg",
-        "/images/besttime/ziro-valley.jpg",
-        "/images/besttime/sela-pass.jpg",
-        "/images/besttime/festival-celebration.jpg",
+        "/images/besttime/tawang-snow.png",
+        "/images/besttime/ziro-valley.png",
+        "/images/besttime/sela-pass.png",
+        "/images/besttime/festival-celebration.png",
       ],
     },
     transport: {
@@ -359,10 +359,9 @@ arunachal: {
       **By Rail:** The nearest railway stations are Naharlagun and Harmuti.  
       Local transport includes taxis and jeeps suited for hilly terrain.`,
       images: [
-        "/images/transport/hollongi-airport.jpg",
-        "/images/transport/mountain-roads.jpg",
-        "/images/transport/naharlagun-railway.jpg",
-        "/images/transport/taxi-jeep.jpg",
+        "/images/transport/hollongi-airport.png",
+        "/images/transport/mountain-roads.png",
+        "/images/transport/naharlagun-railway.png",
       ],
     },
   },
@@ -370,7 +369,7 @@ arunachal: {
     {
       name: "Tawang Monastery",
       desc: "The largest Buddhist monastery in India, perched at 10,000 ft amidst the Himalayas — a serene spiritual haven.",
-      image: "/images/attractions/tawang-monastery.jpg",
+      image: "/images/attractions/tawang-monastery.png",
       event: "Tawang Festival — October 2025",
       lat: 27.5860,
       lon: 91.8590,
@@ -378,7 +377,7 @@ arunachal: {
     {
       name: "Ziro Valley",
       desc: "Famous for its lush paddy fields and the Ziro Music Festival, it’s the cultural heartland of the Apatani tribe.",
-      image: "/images/attractions/ziro-valley.jpg",
+      image: "/images/attractions/ziro-valley.png",
       event: "Ziro Music Festival — September 2025",
       lat: 27.5623,
       lon: 93.8286,
@@ -386,7 +385,7 @@ arunachal: {
     {
       name: "Sela Pass",
       desc: "A breathtaking high-altitude mountain pass at 13,700 ft, known for its frozen lake and snow-capped vistas.",
-      image: "/images/attractions/sela-pass.jpg",
+      image: "/images/attractions/sela-pass.png",
       event: "Winter Trek — December 2025",
       lat: 27.5030,
       lon: 92.0885,
@@ -394,7 +393,7 @@ arunachal: {
     {
       name: "Namdapha National Park",
       desc: "One of India’s largest biodiversity hotspots, home to tigers, red pandas, and rare Himalayan flora.",
-      image: "/images/attractions/namdapha.jpg",
+      image: "/images/attractions/namdapha.png",
       event: "Wildlife Safari — November to March 2025",
       lat: 27.4909,
       lon: 96.3723,
@@ -404,44 +403,39 @@ arunachal: {
     {
       name: "Thukpa",
       desc: "A comforting noodle soup influenced by Tibetan cuisine, made with vegetables, eggs, or meat.",
-      image: "/images/cuisine/thukpa.jpg",
+      image: "/images/cuisine/thukpa.png",
     },
     {
       name: "Zan",
       desc: "A staple dish of the Monpa tribe — made from millet flour and eaten with spicy meat or vegetable stew.",
-      image: "/images/cuisine/zan.jpg",
+      image: "/images/cuisine/zan.png",
     },
     {
       name: "Apong (Rice Beer)",
       desc: "A traditional rice beer brewed locally, often served during festivals and celebrations.",
-      image: "/images/cuisine/apong.jpg",
+      image: "/images/cuisine/apong.png",
     },
     {
       name: "Pika Pila",
       desc: "A tangy and spicy pickle made from bamboo shoots and pork fat, a favorite among the Apatani tribe.",
-      image: "/images/cuisine/pika-pila.jpg",
-    },
-    {
-      name: "Gyapa Khazi",
-      desc: "A Monpa-style fried rice cooked with meat, fermented cheese, and local herbs — rich and aromatic.",
-      image: "/images/cuisine/gyapa-khazi.jpg",
+      image: "/images/cuisine/pika-pila.png",
     },
   ],
   hotels: [
     {
-      name: "Tawang View Hotel",
+      name: "Hotel Tawang Heights",
       status: "Available",
-      image: "/images/hotels/tawang-view.jpg",
+      image: "/images/hotels/tawang-hotel.png",
     },
     {
       name: "Hotel Blue Pine, Bomdila",
       status: "Available",
-      image: "/images/hotels/blue-pine.jpg",
+      image: "/images/hotels/blue-pine.png",
     },
     {
       name: "Ziro Valley Resort",
       status: "Full",
-      image: "/images/hotels/ziro-valley-resort.jpg",
+      image: "/images/hotels/ziro-valley-resort.png",
     },
   ],
 },
