@@ -7,7 +7,7 @@ const states = [
     { name: "Arunachal Pradesh", img: "/arunachal.jpeg",route: "/states/arunachal"},
     { name: "Meghalaya", img: "meghalaya.jpg", route: "/states/meghalaya"},
     { name: "Nagaland", img: "nagaland.jpg", route: "/states/nagaland"},
-    { name: "Manipur", img: "manipur.jpg", route: "/states/manipur"},
+    { name: "Manipur", img: "manipur.jpeg", route: "/states/manipur"},
     { name: "Tripura", img: "tripura.jpeg", route: "/states/tripura"},
     { name: "Mizoram", img: "mizoram.avif", route: "/states/mizoram"},
     { name: "Sikkim", img: "sikkim.jpg", route: "/states/sikkim" },
