@@ -4,9 +4,7 @@ import { BrowserRouter as Router, Routes, Route, useLocation } from "react-route
 import { motion } from "framer-motion";
 import LoadingScreen from "./components/Loading.jsx";
 import Header from "./components/Header.jsx";
-import HeroSection from "./components/Hero.jsx";
 import StatesTabs from "./components/state/StatesTabs.jsx";
-import GlobalBackground from "./components/GlobalBg.jsx";
 import About from "./components/About.jsx";
 import RainCanvas from "./components/RainCanvas.jsx";
 import AirplaneLoader from "./components/RouteLoader.jsx";
@@ -18,6 +16,8 @@ import AttractionsPage from "./components/state/Attraction/AttractionPages.jsx";
 import DustbinWidget from "./components/DustbinWidget.jsx";
 import Chat from "./components/Chat.jsx";
 import EcoMaps from "./components/MapView.jsx";
+import GlobalBg from "./components/GlobalBg.jsx";
+import Hero from "./components/Hero.jsx";
 
 function MainContent() {
   const navigate=useNavigate();
@@ -59,10 +59,10 @@ function MainContent() {
             path="/"
             element={
               <>
-                <GlobalBackground />
+                <GlobalBg />
                 <RainCanvas />
                 <Header />
-                <HeroSection />
+                <Hero/>
                 <About />
                 <StatesTabs />
               </>
