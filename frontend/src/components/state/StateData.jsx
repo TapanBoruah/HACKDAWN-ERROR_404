@@ -27,10 +27,9 @@ export const stateDetails = {
   slangWords: {
       title: "Local Slang Words & Phrases",
       words: [
-        { term: "Deuta", meaning: "Father (used in Assamese)" },
-        { term: "Aita", meaning: "Mother" },
-        { term: "Bhaal", meaning: "Good/Nice" },
-        { term: "Ki khobor?", meaning: "What's up? / How are you?" },
+        { term: "Kela", meaning: "Somewhat Abusive and disrespectful" },
+        { term: "Boak", meaning: "Used as slang" },
+        { term: "Bal", meaning: "Disrespectful word" },
       ],
     },
   },
@@ -145,6 +144,13 @@ export const stateDetails = {
       images: [
         "/images/transport/dimapur-airport.png",
         "/images/transport/rail-nagaland.png",
+      ],
+    },
+      slangWords: {
+      title: "Local Slang Words & Phrases",
+      words: [
+        { term: "Lora", meaning: "Referred to Son" },
+        { term: "Philippines", meaning: "I will wash you like a cloth" },
       ],
     },
   },
@@ -371,6 +377,13 @@ arunachal: {
         "/images/transport/hollongi-airport.png",
         "/images/transport/mountain-roads.png",
         "/images/transport/naharlagun-railway.png",
+      ],
+    },
+      slangWords: {
+      title: "Local Slang Words & Phrases",
+      words: [
+        { term: "Haring", meaning: "Referred to outsiders." },
+        { term: "Bhai", meaning: "Inferior" },
       ],
     },
   },
