@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate,useParams } from "react-router-dom";
 import { MapContainer, TileLayer, Marker, Popup } from "react-leaflet";
 import "leaflet/dist/leaflet.css";
 import L from "leaflet";
@@ -11,12 +11,22 @@ const AttractionsPage = () => {
   const [hotels, setHotels] = useState([]);
   const [selectedHotel, setSelectedHotel] = useState(null);
   const [activeTab, setActiveTab] = useState("overview");
+  const { stateName } = useParams();
+   const details = stateDetails[stateName?.toLowerCase()];
+
+  if (!details) {
+    return (
+      <div style={{ padding: "20px", textAlign: "center" }}>
+        <h2>⚠️ Attractions not found for "{stateName}"</h2>
+      </div>
+    );
+  }
 
   const navigate=useNavigate();
 
   const fetchNearbyHotels = async (lat, lon) => {
     try {
-      const res = await fetch(
+      const res = await fetch(  
         `https://api.geoapify.com/v2/places?categories=accommodation.hotel&filter=circle:${lon},${lat},50000&bias=proximity:${lon},${lat}&limit=10&apiKey=6522b929778849aca94234fa5c13ede9`
       );
 
@@ -73,7 +83,7 @@ const AttractionsPage = () => {
   return (
     <div className="min-h-screen bg-gray-100 p-8">
       <h1 className="text-3xl font-bold mb-8 text-center text-blue-700">
-        Assam Attractions
+        {details.name} Attractions
       </h1>
         <motion.button
           whileHover={{ scale: 1.1 }}
@@ -84,7 +94,7 @@ const AttractionsPage = () => {
           ← Back
         </motion.button>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {assam.attractions.map((a, i) => (
+        {details.attractions.map((a, i) => (
           <div
             key={i}
             onClick={() => handleAttractionClick(a)}
@@ -127,7 +137,7 @@ const AttractionsPage = () => {
               className="rounded-t-2xl w-full h-64 object-cover"
             />
 
-            {/* Tabs */}
+          
             <div className="border-b border-gray-200 flex justify-center mt-4 sticky top-0 bg-white z-10">
               {["overview", "reach", "map", "hotels"].map((tab) => (
                 <button
@@ -150,7 +160,7 @@ const AttractionsPage = () => {
 
           
             <div className="p-6">
-              {/* Overview */}
+          
               {activeTab === "overview" && (
                 <>
                   <h2 className="text-2xl font-bold mb-2">
@@ -166,8 +176,7 @@ const AttractionsPage = () => {
                 <>
                   <h3 className="text-xl font-semibold mb-2">🗺️ How to Reach</h3>
                   <p className="text-gray-700 mb-3">
-                    You can reach here from Guwahati by road or train. The map
-                    shows the location for easy navigation.
+                    You can reach here from the nearest city by road or train.
                   </p>
                   <a
                     href={`https://www.google.com/maps/dir/?api=1&destination=${selectedAttraction.lat},${selectedAttraction.lon}`}
