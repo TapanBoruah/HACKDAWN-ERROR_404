@@ -28,7 +28,7 @@ export default function StateDetailsPage({ details }) {
 
   return (
     
-    <section className="w-full  text-gray-900 relative" style={{
+    <section className="w-full scroll-mt-14  text-gray-900 relative" style={{
       backgroundImage: "url('/bg.jpg')",
       backgroundSize: "cover",
       backgroundPosition: "bottom",

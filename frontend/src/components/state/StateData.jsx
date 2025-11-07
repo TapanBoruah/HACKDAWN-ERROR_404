@@ -152,7 +152,7 @@ export const stateDetails = {
     {
       name: "Kohima War Cemetery",
       desc: "A World War II memorial honoring Allied soldiers, surrounded by serene hills.",
-      image: "/images/attractions/kohima-war-cemetery.jpg",
+      image: "/images/attractions/kohima-war-cemetery.png",
       event: "Remembrance Ceremony — April 2025",
       lat: 25.6751,
       lon: 94.1086,
@@ -160,7 +160,7 @@ export const stateDetails = {
     {
       name: "Dzukou Valley",
       desc: "Known as the ‘Valley of Flowers of the Northeast’, famous for its seasonal blooms and scenic treks.",
-      image: "/images/attractions/dzukou-valley.jpg",
+      image: "/images/attractions/dzukou-valley.png",
       event: "Dzukou Valley Trek — June to September 2025",
       lat: 25.5793,
       lon: 93.8094,
@@ -168,7 +168,7 @@ export const stateDetails = {
     {
       name: "Hornbill Festival (Kisama Heritage Village)",
       desc: "Nagaland’s grand festival showcasing tribal dances, crafts, and local cuisine.",
-      image: "/images/attractions/hornbill-festival.jpg",
+      image: "/images/attractions/hornbill-festival.png",
       event: "Hornbill Festival — December 1–10, 2025",
       lat: 25.6435,
       lon: 94.0936,
@@ -176,7 +176,7 @@ export const stateDetails = {
     {
       name: "Mokokchung",
       desc: "Cultural heart of the Ao tribe, known for its hospitality and scenic hill views.",
-      image: "/images/attractions/mokokchung.jpg",
+      image: "/images/attractions/mokokchung.png",
       event: "Moatsu Festival — May 2025",
       lat: 26.3231,
       lon: 94.5186,
@@ -184,46 +184,36 @@ export const stateDetails = {
   ],
   cuisines: [
     {
-      name: "Smoked Pork with Bamboo Shoot",
-      desc: "A signature Naga dish made from smoked pork, bamboo shoots, and local spices — a flavorful delicacy enjoyed in most households.",
-      image: "/images/cuisine/smoked-pork.jpg",
-    },
-    {
       name: "Axone (Fermented Soybean) Curry",
       desc: "A unique dish using fermented soybean paste, often cooked with meat, giving a distinct earthy flavor.",
-      image: "/images/cuisine/axone.jpg",
+      image: "/images/cuisine/axone.png",
     },
     {
       name: "Galho",
       desc: "A wholesome porridge made of rice, vegetables, and meat — similar to khichdi but with a Naga twist.",
-      image: "/images/cuisine/galho.jpg",
+      image: "/images/cuisine/galho.png",
     },
     {
       name: "Anishi",
       desc: "Dry yam leaves (colocasia) cooked with smoked meat — a popular traditional dish among the Ao tribe.",
-      image: "/images/cuisine/anishi.jpg",
+      image: "/images/cuisine/anishi.png",
     },
     {
       name: "Zutho",
       desc: "A traditional Naga rice beer with a mild tangy flavor, commonly served during festivals.",
-      image: "/images/cuisine/zutho.jpg",
+      image: "/images/cuisine/zutho.png",
     },
   ],
   hotels: [
     {
       name: "Hotel Vivor, Kohima",
       status: "Available",
-      image: "/images/hotels/hotel-vivor.jpg",
+      image: "/images/hotels/hotel-vivor.png",
     },
     {
       name: "Niathu Resort, Dimapur",
       status: "Available",
-      image: "/images/hotels/niathu-resort.jpg",
-    },
-    {
-      name: "East Gate Hotel, Kohima",
-      status: "Full",
-      image: "/images/hotels/east-gate.jpg",
+      image: "/images/hotels/niathu-resort.png",
     },
   ],
 },
@@ -238,10 +228,10 @@ manipur: {
       desc: `Manipur, often called the **“Jewel of India”**, is a land of **breathtaking landscapes, classical dance, and rich traditions**. The people of Manipur take pride in their art, handlooms, and martial traditions. The **Ras Leela**, a classical dance form depicting the divine love of Radha and Krishna, embodies grace and spirituality.  
       The Manipuri people are known for their **vibrant festivals**, including **Yaoshang (Holi)**, **Lai Haraoba**, and **Kang Chingba (Rath Yatra)**. Handwoven textiles, bamboo crafts, and the warm hospitality of the Meitei, Naga, and Kuki communities make Manipur’s culture truly unique.`,
       images: [
-        "/images/culture/ras-leela.jpg",
-        "/images/culture/lai-haraoba.jpg",
-        "/images/culture/manipur-handloom.jpg",
-        "/images/culture/manipur-dance.jpg",
+        "/images/culture/ras-leela.png",
+        "/images/culture/lai-haraoba.png",
+        "/images/culture/manipur-handloom.png",
+        "/images/culture/manipur-dance.png",
       ],
     },
     bestTime: {
@@ -251,10 +241,10 @@ manipur: {
       **Activities:** Visit Loktak Lake, attend cultural festivals, explore markets, and enjoy local performances.  
       **Highlights:** The famous **Sangai Festival** (November) celebrates the state’s heritage, wildlife, and crafts.`,
       images: [
-        "/images/besttime/loktak-lake.jpg",
-        "/images/besttime/sangai-festival.jpg",
-        "/images/besttime/imphal-view.jpg",
-        "/images/besttime/ukhrul-hills.jpg",
+        "/images/besttime/loktak-lake.png",
+        "/images/besttime/sangai-festival.png",
+        "/images/besttime/imphal-view.png",
+        "/images/besttime/ukhrul-hills.png",
       ],
     },
     transport: {
@@ -265,10 +255,8 @@ manipur: {
       **By Rail:** The nearest railhead is **Dimapur**, with new rail lines under construction to Imphal.  
       Within cities, local taxis, auto-rickshaws, and buses are easily available.`,
       images: [
-        "/images/transport/imphal-airport.jpg",
-        "/images/transport/manipur-highway.jpg",
-        "/images/transport/local-bus.jpg",
-        "/images/transport/railway-work.jpg",
+        "/images/transport/imphal-airport.png",
+        "/images/transport/manipur-highway.png",
       ],
     },
   },
@@ -276,7 +264,7 @@ manipur: {
     {
       name: "Loktak Lake",
       desc: "The largest freshwater lake in Northeast India, famous for its floating islands called ‘phumdis’.",
-      image: "/images/attractions/loktak-lake.jpg",
+      image: "/images/attractions/loktak-lake.png",
       event: "Sangai Festival Boat Rides — November 2025",
       lat: 24.4967,
       lon: 93.7833,
@@ -284,7 +272,7 @@ manipur: {
     {
       name: "Kangla Fort",
       desc: "Ancient royal palace of the Meitei kings, located in the heart of Imphal, rich in legends and heritage.",
-      image: "/images/attractions/kangla-fort.jpg",
+      image: "/images/attractions/kangla-fort.png",
       event: "Kangla Heritage Walk — Year-round",
       lat: 24.8170,
       lon: 93.9484,
@@ -292,7 +280,7 @@ manipur: {
     {
       name: "Keibul Lamjao National Park",
       desc: "The world’s only floating national park, home to the endangered Sangai deer — the state animal of Manipur.",
-      image: "/images/attractions/keibul-lamjao.jpg",
+      image: "/images/attractions/keibul-lamjao.png",
       event: "Wildlife Safari — Oct to Mar 2025",
       lat: 24.4975,
       lon: 93.8126,
@@ -300,7 +288,7 @@ manipur: {
     {
       name: "Ukhrul",
       desc: "Hill station known for its rolling hills, Tangkhul Naga culture, and the rare Shirui Lily.",
-      image: "/images/attractions/ukhrul.jpg",
+      image: "/images/attractions/ukhrul.png",
       event: "Shirui Lily Festival — May 2025",
       lat: 25.1046,
       lon: 94.3616,
@@ -310,44 +298,34 @@ manipur: {
     {
       name: "Eromba",
       desc: "A spicy and flavorful dish made from mashed boiled vegetables and fermented fish, seasoned with local herbs.",
-      image: "/images/cuisine/eromba.jpg",
+      image: "/images/cuisine/eromba.png",
     },
     {
       name: "Chamthong (Vegetable Stew)",
       desc: "A healthy stew made with seasonal vegetables, herbs, and sometimes fish — a staple in every Manipuri household.",
-      image: "/images/cuisine/chamthong.jpg",
-    },
-    {
-      name: "Nga-Thongba",
-      desc: "Traditional Manipuri fish curry cooked with local spices and fresh herbs, served with rice.",
-      image: "/images/cuisine/nga-thongba.jpg",
+      image: "/images/cuisine/chamthong.png",
     },
     {
       name: "Singju",
       desc: "A traditional salad made with shredded vegetables, chickpea powder, and herbs — crunchy, spicy, and refreshing.",
-      image: "/images/cuisine/singju.jpg",
-    },
-    {
-      name: "Alu Kangmet",
-      desc: "Mashed boiled potatoes mixed with mustard oil and chilies — simple yet delicious comfort food.",
-      image: "/images/cuisine/alu-kangmet.jpg",
+      image: "/images/cuisine/singju.png",
     },
   ],
   hotels: [
     {
       name: "Classic Grande, Imphal",
       status: "Available",
-      image: "/images/hotels/classic-grande.jpg",
+      image: "/images/hotels/classic-grande.png",
     },
     {
       name: "Hotel Imphal by The Classic",
       status: "Available",
-      image: "/images/hotels/hotel-imphal.jpg",
+      image: "/images/hotels/hotel-imphal.png",
     },
     {
       name: "The Sangai Continental",
       status: "Full",
-      image: "/images/hotels/sangai-continental.jpg",
+      image: "/images/hotels/sangai-continental.png",
     },
   ],
 },
@@ -363,10 +341,10 @@ arunachal: {
       desc: `Arunachal Pradesh, known as the **Land of the Rising Sun**, is home to over **26 major tribes and more than 100 sub-tribes**, each with its own traditions, dialects, and festivals. The people celebrate life in close harmony with nature through vibrant festivals like **Losar**, **Solung**, and **Nyokum**.  
       The region’s culture is expressed in its colorful attire, bamboo and cane crafts, folk dances like the **Apatani and Monpa dances**, and warm hospitality. Tibetan Buddhist monasteries, tribal heritage, and spiritual serenity make Arunachal a land where **tradition meets tranquility**.`,
       images: [
-        "/images/culture/arunachal-festival.jpg",
-        "/images/culture/monpa-dance.jpg",
-        "/images/culture/tawang-monastery.jpg",
-        "/images/culture/tribal-attire.jpg",
+        "/images/culture/arunachal-festival.png",
+        "/images/culture/monpa-dance.png",
+        "/images/culture/tawang-monastery.png",
+        "/images/culture/tribal-attire.png",
       ],
     },
     bestTime: {
@@ -376,10 +354,10 @@ arunachal: {
       **Activities:** Ideal for trekking, monastery visits, and attending cultural festivals.  
       **Highlights:** The **Tawang Festival** (October) and **Losar** (February) are perfect occasions to witness traditional dances, local music, and Buddhist rituals.`,
       images: [
-        "/images/besttime/tawang-snow.jpg",
-        "/images/besttime/ziro-valley.jpg",
-        "/images/besttime/sela-pass.jpg",
-        "/images/besttime/festival-celebration.jpg",
+        "/images/besttime/tawang-snow.png",
+        "/images/besttime/ziro-valley.png",
+        "/images/besttime/sela-pass.png",
+        "/images/besttime/festival-celebration.png",
       ],
     },
     transport: {
@@ -390,10 +368,9 @@ arunachal: {
       **By Rail:** The nearest railway stations are Naharlagun and Harmuti.  
       Local transport includes taxis and jeeps suited for hilly terrain.`,
       images: [
-        "/images/transport/hollongi-airport.jpg",
-        "/images/transport/mountain-roads.jpg",
-        "/images/transport/naharlagun-railway.jpg",
-        "/images/transport/taxi-jeep.jpg",
+        "/images/transport/hollongi-airport.png",
+        "/images/transport/mountain-roads.png",
+        "/images/transport/naharlagun-railway.png",
       ],
     },
   },
@@ -401,7 +378,7 @@ arunachal: {
     {
       name: "Tawang Monastery",
       desc: "The largest Buddhist monastery in India, perched at 10,000 ft amidst the Himalayas — a serene spiritual haven.",
-      image: "/images/attractions/tawang-monastery.jpg",
+      image: "/images/attractions/tawang-monastery.png",
       event: "Tawang Festival — October 2025",
       lat: 27.5860,
       lon: 91.8590,
@@ -409,7 +386,7 @@ arunachal: {
     {
       name: "Ziro Valley",
       desc: "Famous for its lush paddy fields and the Ziro Music Festival, it’s the cultural heartland of the Apatani tribe.",
-      image: "/images/attractions/ziro-valley.jpg",
+      image: "/images/attractions/ziro-valley.png",
       event: "Ziro Music Festival — September 2025",
       lat: 27.5623,
       lon: 93.8286,
@@ -417,7 +394,7 @@ arunachal: {
     {
       name: "Sela Pass",
       desc: "A breathtaking high-altitude mountain pass at 13,700 ft, known for its frozen lake and snow-capped vistas.",
-      image: "/images/attractions/sela-pass.jpg",
+      image: "/images/attractions/sela-pass.png",
       event: "Winter Trek — December 2025",
       lat: 27.5030,
       lon: 92.0885,
@@ -425,7 +402,7 @@ arunachal: {
     {
       name: "Namdapha National Park",
       desc: "One of India’s largest biodiversity hotspots, home to tigers, red pandas, and rare Himalayan flora.",
-      image: "/images/attractions/namdapha.jpg",
+      image: "/images/attractions/namdapha.png",
       event: "Wildlife Safari — November to March 2025",
       lat: 27.4909,
       lon: 96.3723,
@@ -435,44 +412,39 @@ arunachal: {
     {
       name: "Thukpa",
       desc: "A comforting noodle soup influenced by Tibetan cuisine, made with vegetables, eggs, or meat.",
-      image: "/images/cuisine/thukpa.jpg",
+      image: "/images/cuisine/thukpa.png",
     },
     {
       name: "Zan",
       desc: "A staple dish of the Monpa tribe — made from millet flour and eaten with spicy meat or vegetable stew.",
-      image: "/images/cuisine/zan.jpg",
+      image: "/images/cuisine/zan.png",
     },
     {
       name: "Apong (Rice Beer)",
       desc: "A traditional rice beer brewed locally, often served during festivals and celebrations.",
-      image: "/images/cuisine/apong.jpg",
+      image: "/images/cuisine/apong.png",
     },
     {
       name: "Pika Pila",
       desc: "A tangy and spicy pickle made from bamboo shoots and pork fat, a favorite among the Apatani tribe.",
-      image: "/images/cuisine/pika-pila.jpg",
-    },
-    {
-      name: "Gyapa Khazi",
-      desc: "A Monpa-style fried rice cooked with meat, fermented cheese, and local herbs — rich and aromatic.",
-      image: "/images/cuisine/gyapa-khazi.jpg",
+      image: "/images/cuisine/pika-pila.png",
     },
   ],
   hotels: [
     {
-      name: "Tawang View Hotel",
+      name: "Hotel Tawang Heights",
       status: "Available",
-      image: "/images/hotels/tawang-view.jpg",
+      image: "/images/hotels/tawang-hotel.png",
     },
     {
       name: "Hotel Blue Pine, Bomdila",
       status: "Available",
-      image: "/images/hotels/blue-pine.jpg",
+      image: "/images/hotels/blue-pine.png",
     },
     {
       name: "Ziro Valley Resort",
       status: "Full",
-      image: "/images/hotels/ziro-valley-resort.jpg",
+      image: "/images/hotels/ziro-valley-resort.png",
     },
   ],
 },
