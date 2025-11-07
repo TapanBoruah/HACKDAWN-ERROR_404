@@ -2,7 +2,7 @@ import React, { useRef } from "react";
 import { motion } from "framer-motion";
 import { useNavigate, useParams } from "react-router-dom";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import RainCanvas from "../RainCanvas.jsx";
+import RainCanvas from "./RainCanvas.jsx";
 import Header from "../Header.jsx";
 
 
