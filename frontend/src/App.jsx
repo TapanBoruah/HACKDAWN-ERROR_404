@@ -72,6 +72,7 @@ function MainContent() {
           <Route path="/login" element={<Login/>} /> 
           <Route path="register" element={<Register/>} />
           <Route path="/states/assam" element={<StateDetailsPage details={stateDetails.assam} />} />
+          <Route path="/states/arunachal" element={<StateDetailsPage details={stateDetails.arunachal} />} />
           <Route path="/states/nagaland" element={<StateDetailsPage details={stateDetails.nagaland} />} />
           <Route path="/state/:stateName/attractions" element={<AttractionsPage />} />
 
