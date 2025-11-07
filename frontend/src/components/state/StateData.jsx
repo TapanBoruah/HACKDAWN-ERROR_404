@@ -109,10 +109,10 @@ export const stateDetails = {
       title: "Culture of Nagaland",
       desc: `Nagaland’s culture is a **vibrant tapestry of 16 major tribes**, each with its own unique customs, festivals, and traditional attire. The state is famously known as the **“Land of Festivals”**, as celebrations mark every agricultural cycle. The iconic **Hornbill Festival**, held every December, brings together all tribes in a spectacular showcase of **dance, music, crafts, and cuisine**. Nagas are known for their **colorful shawls**, intricate beadwork, and community-driven lifestyle that honors nature and unity.`,
       images: [
-        "/images/culture/nagaland-attire.jpg",
-        "/images/culture/hornbill-dance.jpg",
-        "/images/culture/tribal-festival.jpg",
-        "/images/culture/naga-artifacts.jpg",
+        "/images/culture/nagaland_attire.png",
+        "/images/culture/hornbill_dance.png",
+        "/images/culture/tribal_festival.png",
+        "/images/culture/naga_artifacts.png",
       ],
     },
     bestTime: {
@@ -122,10 +122,9 @@ export const stateDetails = {
       **Activities:** Attend the Hornbill Festival in December, go hiking in Dzukou Valley, and explore tribal villages.  
       **Highlights:** Winter months (Nov–Feb) are festival-rich and offer clear skies, while spring (Mar–May) brings lush greenery and blooming flowers across the hills.`,
       images: [
-        "/images/besttime/dzukou-valley.jpg",
-        "/images/besttime/hornbill-festival.jpg",
-        "/images/besttime/trekking.jpg",
-        "/images/besttime/kohima-town.jpg",
+        "/images/besttime/dzukou-valley.png",
+        "/images/besttime/hornbill-festival.png",
+        "/images/besttime/trekking.png",
       ],
     },
     transport: {
@@ -135,10 +134,8 @@ export const stateDetails = {
       **By rail:** Dimapur Railway Station is the main railhead.  
       **Local transport:** Shared taxis, buses, and bikes are common for inter-town travel.`,
       images: [
-        "/images/transport/dimapur-airport.jpg",
-        "/images/transport/nagaland-roads.jpg",
-        "/images/transport/rail-nagaland.jpg",
-        "/images/transport/local-transport.jpg",
+        "/images/transport/dimapur-airport.png",
+        "/images/transport/rail-nagaland.png",
       ],
     },
   },
