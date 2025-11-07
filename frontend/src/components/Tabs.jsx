@@ -4,13 +4,14 @@ import AutoSlideGallery from "./AutoSlideGallery.jsx";
 import ReactMarkdown from "react-markdown";
 
 export default function Tabs({ data }) {
-  const tabs = ["Culture", "Best Time", "Transportation"];
+  const tabs = ["Culture", "Best Time", "Transportation","Slang Words"];
   const [active, setActive] = useState("Culture");
 
   const tabData = {
     Culture: data.culture,
     "Best Time": data.bestTime,
     Transportation: data.transport,
+    "Slang Words": data.slangWords,
   };
   const current=tabData[active];
 
@@ -43,12 +44,24 @@ export default function Tabs({ data }) {
           <h3 className="text-2xl font-semibold text-green-800 mb-3">
             {current.title}
           </h3>
-          <ReactMarkdown>{current.desc}</ReactMarkdown>
+          {active === "Slang Words" ? (
+            <ul className="list-disc pl-6 text-gray-700">
+              {current.words?.map((word, i) => (
+                <li key={i}>
+                  <strong>{word.term}:</strong> {word.meaning}
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <ReactMarkdown>{current.desc}</ReactMarkdown>
+          )}
         </div>
 
-        <div className="flex flex-row gap-4 overflow-x-auto snap-x snap-mandatory pb-4">
-          <AutoSlideGallery images={current.images} />
-        </div>
+        {current.images && (
+          <div className="flex flex-row gap-4 overflow-x-auto snap-x snap-mandatory pb-4">
+            <AutoSlideGallery images={current.images} />
+          </div>
+        )}
       </motion.div>
     </div>
   );

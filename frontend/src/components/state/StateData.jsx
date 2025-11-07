@@ -24,6 +24,15 @@ export const stateDetails = {
     desc: "Assam is well connected by air (Guwahati Airport), rail, and road to major cities across India. Between inter district or places  water transport is also available.",
     images: ["/images/transport/rail.webp", "/images/transport/bus.jpeg","/images/transport/water.jpg","/images/transport/flight.webp"],
   },
+  slangWords: {
+      title: "Local Slang Words & Phrases",
+      words: [
+        { term: "Deuta", meaning: "Father (used in Assamese)" },
+        { term: "Aita", meaning: "Mother" },
+        { term: "Bhaal", meaning: "Good/Nice" },
+        { term: "Ki khobor?", meaning: "What's up? / How are you?" },
+      ],
+    },
   },
     attractions: [
       {

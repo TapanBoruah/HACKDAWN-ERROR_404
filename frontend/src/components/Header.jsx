@@ -5,24 +5,26 @@ import axios from "axios";
 
 export default function Header() {
 
-    const [scrolled, setScrolled] = useState(false);
-    const [isLoggedIn, setIsLoggedIn] = useState(false);
-    const [sidebarOpen, setSidebarOpen] = useState(false);
-    const navigate=useNavigate();
+  const [scrolled, setScrolled] = useState(false);
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
+  const [sidebarOpen, setSidebarOpen] = useState(false);
+  const navigate=useNavigate();
 
-    useEffect(()=>{
-        const handleScroll=()=>{
-            setScrolled(window.scrollY>50);
-        };
-        window.addEventListener("scroll",handleScroll);
-        return()=>window.removeEventListener("scroll",handleScroll);
-    },[]);
-    useEffect(() => {
+  useEffect(()=>{
+    const handleScroll=()=>{
+        setScrolled(window.scrollY>50);
+    };
+    window.addEventListener("scroll",handleScroll);
+    return()=>window.removeEventListener("scroll",handleScroll);
+  },[]);
+
+  useEffect(() => {
     const token = localStorage.getItem("token");
     setIsLoggedIn(!!token);
   }, []);
+  
   const handleLogout = () => {
-     localStorage.removeItem("token");
+    localStorage.removeItem("token");
     localStorage.removeItem("username");
     localStorage.removeItem("email");
     setIsLoggedIn(false);
@@ -43,7 +45,7 @@ export default function Header() {
     const navLink = [
     { name: "Home", href: "#home", type: "scroll" },
     { name: "About", href: "#about", type: "scroll" },
-    { name: "EcoMaps", href: "#maps", type: "scroll" },
+    { name: "EcoMaps", href: "/maps", type: "route" },
     { name: "Culture", href: "#culture", type: "scroll" },
   ];
   const authLinks = isLoggedIn
@@ -112,6 +114,8 @@ export default function Header() {
               ✖
             </button>
           </div>
+
+          <UserProfile/>
         
         </motion.div>
       )}
@@ -120,4 +124,49 @@ export default function Header() {
 }
 
 
- 
+function UserProfile() {
+  const [user, setUser] = useState(null);
+
+  useEffect(() => {
+    const token = localStorage.getItem("token");
+    if (!token) return;
+
+    axios
+      .get("http://localhost:5000/api/users/profile", {
+        headers: { Authorization: `Bearer ${token}` },
+      })
+      .then((res) => {
+        setUser(res.data);
+      })
+      .catch((err) => {
+        console.error("Error fetching user:", err);
+      });
+  }, []);
+
+  if (!user) {
+    return <p className="text-gray-500">Loading profile...</p>;
+  }
+
+  return (
+    <div className="space-y-4">
+      <div className="flex items-center space-x-4">
+        <img
+          src="/default-avatar.png"
+          alt="avatar"
+          className="w-16 h-16 rounded-full object-cover border-2 border-green-400"
+        />
+        <div>
+          <p className="text-lg font-semibold text-gray-800">{user.name}</p>
+          <p className="text-sm text-gray-500">{user.email}</p>
+        </div>
+      </div>
+
+      <div className="border-t border-gray-300 pt-4">
+        <p className="font-semibold">Total Rewards:</p>
+        <p className="text-green-600 font-bold text-xl">
+          {user.rewards || "120 pts"}
+        </p>
+      </div>
+    </div>
+  );
+}
