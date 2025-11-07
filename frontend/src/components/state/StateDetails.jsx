@@ -2,9 +2,9 @@ import React, { useRef } from "react";
 import { motion } from "framer-motion";
 import { useNavigate, useParams } from "react-router-dom";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import Tabs from "../Tabs.jsx";
-import RainCanvas from "./RainCanvas.jsx";
+import RainCanvas from "../RainCanvas.jsx";
 import Header from "../Header.jsx";
+import Tabs from "../Tabs.jsx"
 
 
 export default function StateDetailsPage({ details }) {

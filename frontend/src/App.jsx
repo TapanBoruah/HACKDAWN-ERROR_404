@@ -3,9 +3,20 @@ import { BrowserRouter as Router, Routes, Route, useLocation } from "react-route
 import { motion } from "framer-motion";
 import Header from "./components/Header.jsx";
 import GlobalBg from "./components/GlobalBg.jsx";
+import RainCanvas from "./components/RainCanvas.jsx";
+import About from "./components/About.jsx";
+import StatesTabs from "./components/state/StatesTabs.jsx";
+import StateDetailsPage from "./components/state/StateDetails.jsx";
+import Login from "./auth/Login.jsx";
+import Register from "./auth/register.jsx";
+import LoadingScreen from "./components/Loading.jsx";
+import { stateDetails } from "./components/state/StateData.jsx";
+import Hero from "./components/Hero.jsx"
+import AttractionsPage from "./components/state/Attraction/AttractionPages.jsx";
 
 function MainContent() {
   const location = useLocation();
+  const [isRouteLoading, setIsRouteLoading] = useState(false);
   const[prevPath,setPrevPath]=useState(location.pathname);
 
   useEffect(() => {
@@ -40,13 +51,21 @@ function MainContent() {
             path="/"
             element={
               <>
-                <GlobalBg/>
+                <GlobalBg />
+                <RainCanvas />
                 <Header />
-              
+                <Hero/>
+                <About />
+                <StatesTabs/>
+
               </>
             }
             />
-
+          <Route path="/login" element={<Login/>} /> 
+          <Route path="register" element={<Register/>} />
+          <Route path="/states/assam" element={<StateDetailsPage details = {stateDetails.assam}/>} />
+          <Route path="/states/nagaland" element={<StateDetailsPage details = {stateDetails.nagaland}/>} />
+          <Route path="/state/:stateName/attractions" element={<AttractionsPage />} />
         </Routes>
       </motion.div>
     
@@ -55,12 +74,16 @@ function MainContent() {
 }
 
 export default function App() {
+  const [loaded, setLoaded] = useState(false);
 
   return (
     <>
+      {!loaded && <LoadingScreen onLoaded={() => setLoaded(true)} />}
+      {loaded && (
         <Router>
           <MainContent />
         </Router>
+      )}
   
     </>
   );

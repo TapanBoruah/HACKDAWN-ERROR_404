@@ -30,7 +30,6 @@ export default function Register() {
   return (
     <div className="min-h-screen flex items-center justify-center bg-linear-to-br from-blue-100 to-blue-300 relative overflow-hidden">
       
-      {/* Airplane animation */}
       <motion.div
         initial={{ x: -100, opacity: 0 }}
         animate={{ x: 1000, opacity: 1 }}
@@ -40,7 +39,7 @@ export default function Register() {
         <FaPlaneDeparture />
       </motion.div>
 
-      {/* Main Card */}
+     
       <motion.div
         initial={{ opacity: 0, y: 50 }}
         animate={{ opacity: 1, y: 0 }}
