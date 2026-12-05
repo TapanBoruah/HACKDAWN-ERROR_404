@@ -83,11 +83,7 @@ npm install
 npm run dev      # http://localhost:5173
 ```
 
-## 📸 Screenshots
-
-_Add screenshots of the home page, a state guide, the eco map and the chatbot here._
-
-<!-- ![Home](docs/home.png) -->
+---
 
 ## 👥 Team
 
